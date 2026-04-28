@@ -194,7 +194,7 @@ def load_csv_to_vector_db(csv_path, clear_existing=True):
             collection.create_index([("numerical_values.difficulty_level", 1)])
             
             logger.info("Created indexes for better query performance")
-            
+
         
         # Display sample of numerical values
         if successful > 0:
